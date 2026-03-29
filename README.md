@@ -21,6 +21,6 @@ This project is a console-based parking management system developed in C++.
    ./parking
 
 ## System Design
-	•	Slot tracking using arrays
-	•	Revenue & occupancy tracking using maps
-	•	Menu-driven user interface
+- Slot tracking using arrays
+- Revenue & occupancy tracking using maps
+- Menu-driven user interface
